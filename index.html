@@ -40,6 +40,14 @@
 </header>
 <div class="posts">
 <article>
+<img class="project-image" src="images/flux-engine.png" alt="" loading="lazy"/>
+<h3>Flux Engine</h3>
+<p>Desenvolvi um motor de eventos em Rust que grava mensagens em disco, recupera o histórico após reinicializações e permite reler eventos a partir de um offset. A demonstração usa SQLite para processar pedidos repetidos uma única vez e expõe métricas no Prometheus.</p>
+<ul class="actions">
+<li><a class="button" href="https://github.com/GuilhermeMarquesss/flux-engine">Ver no GitHub</a></li>
+</ul>
+</article>
+<article>
 <img class="project-image" src="images/nexus-gateway.svg" alt="" loading="lazy"/>
 <h3>Nexus AI Gateway</h3>
 <p>Desenvolvi um gateway em Go para compartilhar modelos de linguagem locais entre aplicações. Ele roteia chamadas de chat por alias, controla permissões e orçamento de tokens por cliente e transmite respostas via SSE. O projeto inclui métricas em Prometheus e Grafana, rastreamento com OpenTelemetry e um benchmark reproduzível.</p>

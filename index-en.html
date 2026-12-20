@@ -40,6 +40,14 @@
 </header>
 <div class="posts">
 <article>
+<img class="project-image" src="images/flux-engine.png" alt="" loading="lazy"/>
+<h3>Flux Engine</h3>
+<p>I built a Rust event engine that persists messages to disk, recovers its log after restarts, and replays events from a given offset. The demo uses SQLite to process duplicate orders only once and exposes Prometheus metrics.</p>
+<ul class="actions">
+<li><a class="button" href="https://github.com/GuilhermeMarquesss/flux-engine">View on GitHub</a></li>
+</ul>
+</article>
+<article>
 <img class="project-image" src="images/nexus-gateway.svg" alt="" loading="lazy"/>
 <h3>Nexus AI Gateway</h3>
 <p>I built a Go gateway for sharing local language models across applications. It routes chat requests by alias, enforces per-client permissions and token budgets, and streams responses over SSE. The project includes Prometheus and Grafana metrics, OpenTelemetry tracing, and a reproducible benchmark.</p>
