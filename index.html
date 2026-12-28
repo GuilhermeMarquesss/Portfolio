@@ -38,26 +38,33 @@
 <header class="major">
 <h2>Projetos</h2>
 </header>
+<section class="project-group">
+<h3>IA e Automação</h3>
 <div class="posts">
 <article>
-<img class="project-image" src="images/orbit-ui.png" alt="" loading="lazy"/>
-<h3>Orbit UI</h3>
-<p>Desenvolvi uma aplicação frontend responsiva com React e TypeScript. A demonstração inclui um painel com indicadores, gestão de registros, notificações e perfis com permissões simuladas. O MSW simula as respostas da API.</p>
+<img class="project-image" src="images/atlas-flow.png" alt="" loading="lazy"/>
+<h4>Atlas Flow</h4>
+<p>Desenvolvi uma automação local de compras com n8n e PostgreSQL. O fluxo valida solicitações, encaminha exceções para aprovação humana e consulta o ERP fictício antes de repetir uma emissão. O Ollama pode classificar anexos de forma opcional.</p>
 <ul class="actions">
-<li><a class="button" href="https://github.com/GuilhermeMarquesss/orbit-studio">Ver no GitHub</a></li>
+<li><a class="button" href="https://github.com/GuilhermeMarquesss/atlas-flow">Ver no GitHub</a></li>
 </ul>
 </article>
 <article>
 <img class="project-image" src="images/sentinel-ai-cover.png" alt="" loading="lazy"/>
-<h3>Sentinel AI</h3>
+<h4>Sentinel AI</h4>
 <p>Desenvolvi um assistente de compras que consulta políticas com RAG, cita as fontes e aguarda aprovação humana antes de registrar uma compra simulada. A demonstração mostra como o assistente retoma a execução após uma falha e registra a compra uma única vez, mesmo com aprovações repetidas.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/sentinel-ai">Ver no GitHub</a></li>
 </ul>
 </article>
+</div>
+</section>
+<section class="project-group">
+<h3>Backend e Infraestrutura</h3>
+<div class="posts">
 <article>
 <img class="project-image" src="images/flux-engine-cover.png" alt="" loading="lazy"/>
-<h3>Flux Engine</h3>
+<h4>Flux Engine</h4>
 <p>Desenvolvi um motor de eventos em Rust que grava mensagens em disco, recupera o histórico após reinicializações e permite reler eventos a partir de um offset. A demonstração usa SQLite para processar pedidos repetidos uma única vez e expõe métricas no Prometheus.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/flux-engine">Ver no GitHub</a></li>
@@ -65,15 +72,33 @@
 </article>
 <article>
 <img class="project-image" src="images/nexus-gateway.svg" alt="" loading="lazy"/>
-<h3>Nexus AI Gateway</h3>
+<h4>Nexus AI Gateway</h4>
 <p>Desenvolvi um gateway em Go para compartilhar modelos de linguagem locais entre aplicações. Ele roteia chamadas de chat por alias, controla permissões e orçamento de tokens por cliente e transmite respostas via SSE. O projeto inclui métricas em Prometheus e Grafana, rastreamento com OpenTelemetry e um benchmark reproduzível.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/nexus-ai-gateway">Ver no GitHub</a></li>
 </ul>
 </article>
+</div>
+</section>
+<section class="project-group">
+<h3>Frontend</h3>
+<div class="posts">
+<article>
+<img class="project-image" src="images/orbit-ui.png" alt="" loading="lazy"/>
+<h4>Orbit UI</h4>
+<p>Desenvolvi uma aplicação frontend responsiva com React e TypeScript. A demonstração inclui um painel com indicadores, gestão de registros, notificações e perfis com permissões simuladas. O MSW simula as respostas da API.</p>
+<ul class="actions">
+<li><a class="button" href="https://github.com/GuilhermeMarquesss/orbit-studio">Ver no GitHub</a></li>
+</ul>
+</article>
+</div>
+</section>
+<section class="project-group">
+<h3>Ciência de Dados</h3>
+<div class="posts">
 <article>
 <img class="project-image" src="images/bank.jpg" alt="" loading="lazy"/>
-<h3>Análise de Crédito para Bancos.</h3>
+<h4>Análise de Crédito para Bancos.</h4>
 <p>Eu usei Python, Estatística e tecnicas não-supervisionadas de Machine Learning . Foi solicitado ao time de cientistas de dados, que com base no histórico de recomendações ("negar" ou "conceder") da empresa de crédito, aliado ao histórico financeiro dos clientes, desenvolvam um modelo de avaliação de aumento de limite de cartão de crédito dentro de casa.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/Credit-Card">Ver no GitHub</a></li>
@@ -81,7 +106,7 @@
 </article>
 <article>
 <img class="project-image" src="images/Rossmann.jpg" alt="" loading="lazy"/>
-<h3>Construção de um programa de previsão de vendas.</h3>
+<h4>Construção de um programa de previsão de vendas.</h4>
 <p>Eu usei Python, Estatística e tecnicas não-supervisionadas de Machine Learning . O diretor financeiro (CFO) exigiu modelos de previsão para a equipe de análise para apoiar sua decisão de quanto orçamento em cada loja precisa ser alocado.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/DataScience_Em_Producao">Ver no GitHub</a></li>
@@ -89,7 +114,7 @@
 </article>
 <article>
 <img class="project-image" src="images/health.jpg" alt="" loading="lazy"/>
-<h3>Modelo de previsão de possíveis novos clientes </h3>
+<h4>Modelo de previsão de possíveis novos clientes </h4>
 <p>Construí um modelo para prever se um cliente estaria interessado em Seguro de Veículo. Eu usei Python, Estatística e tecnicas não-supervisionadas de Machine Learning</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/Health_Insurance_Cross_Sell">Ver no GitHub</a></li>
@@ -97,13 +122,14 @@
 </article>
 <article>
 <img class="project-image" src="images/fraud2.jpg" alt="" loading="lazy"/>
-<h3>Detectar transações fraudulentas.</h3>
+<h4>Detectar transações fraudulentas.</h4>
 <p>Foi criado um modelo para encontrar transações fraudulentas.Eu usei Python, Estatística e tecnicas não-supervisionadas de Machine Learning.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/Block_Fraud">Ver no GitHub</a></li>
 </ul>
 </article>
 </div>
+</section>
 </section>
 <section id="sobre" class="bio">
 <div class="content">
@@ -160,7 +186,7 @@
 <ul>
 <li>Agentes de IA, sistemas multiagentes, LLMs, RAG e MCP</li>
 <li>LangChain, LangGraph, LlamaIndex, CrewAI e Claude Code</li>
-<li>LLMOps e engenharia de prompts</li>
+<li>LLMOps, engenharia de prompts, Ollama e n8n</li>
 </ul>
 </div>
 </article>
@@ -169,9 +195,10 @@
 <div class="content">
 <h3>Engenharia de Software e Cloud</h3>
 <ul>
-<li>Python, FastAPI, React e APIs</li>
-<li>Google Cloud, AWS e Azure</li>
-<li>Cloud Run, Cloud Functions e integração de sistemas</li>
+<li>Python, Go, Rust, FastAPI e APIs REST</li>
+<li>React, TypeScript, Vite e Tailwind CSS</li>
+<li>Google Cloud, AWS e Azure · Cloud Run e Cloud Functions</li>
+<li>Docker Compose, Prometheus, Grafana e OpenTelemetry</li>
 </ul>
 </div>
 </article>
@@ -180,7 +207,7 @@
 <div class="content">
 <h3>Engenharia de Dados</h3>
 <ul>
-<li>SQL, BigQuery, Snowflake e Databricks</li>
+<li>SQL, PostgreSQL (pgvector), SQLite, BigQuery, Snowflake e Databricks</li>
 <li>ETL, ELT, PySpark e Delta Lake</li>
 </ul>
 </div>

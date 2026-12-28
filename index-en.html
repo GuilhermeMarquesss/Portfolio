@@ -38,26 +38,33 @@
 <header class="major">
 <h2>Projects</h2>
 </header>
+<section class="project-group">
+<h3>AI and Automation</h3>
 <div class="posts">
 <article>
-<img class="project-image" src="images/orbit-ui.png" alt="" loading="lazy"/>
-<h3>Orbit UI</h3>
-<p>I built a responsive frontend application with React and TypeScript. The demo includes a metrics dashboard, record management, notifications, and user roles with simulated permissions. MSW mocks the API responses.</p>
+<img class="project-image" src="images/atlas-flow.png" alt="" loading="lazy"/>
+<h4>Atlas Flow</h4>
+<p>I built a local procurement workflow with n8n and PostgreSQL. It validates requests, routes exceptions for human approval, and checks the simulated ERP for existing orders before retrying. Ollama can optionally classify attachments.</p>
 <ul class="actions">
-<li><a class="button" href="https://github.com/GuilhermeMarquesss/orbit-studio">View on GitHub</a></li>
+<li><a class="button" href="https://github.com/GuilhermeMarquesss/atlas-flow">View on GitHub</a></li>
 </ul>
 </article>
 <article>
 <img class="project-image" src="images/sentinel-ai-cover.png" alt="" loading="lazy"/>
-<h3>Sentinel AI</h3>
+<h4>Sentinel AI</h4>
 <p>I built a procurement assistant that retrieves policy documents with RAG, cites its sources, and waits for human approval before recording a simulated purchase. The demo shows how it resumes after a failure and records the purchase only once, even when approval is submitted twice.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/sentinel-ai">View on GitHub</a></li>
 </ul>
 </article>
+</div>
+</section>
+<section class="project-group">
+<h3>Backend and Infrastructure</h3>
+<div class="posts">
 <article>
 <img class="project-image" src="images/flux-engine-cover.png" alt="" loading="lazy"/>
-<h3>Flux Engine</h3>
+<h4>Flux Engine</h4>
 <p>I built a Rust event engine that persists messages to disk, recovers its log after restarts, and replays events from a given offset. The demo uses SQLite to process duplicate orders only once and exposes Prometheus metrics.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/flux-engine">View on GitHub</a></li>
@@ -65,15 +72,33 @@
 </article>
 <article>
 <img class="project-image" src="images/nexus-gateway.svg" alt="" loading="lazy"/>
-<h3>Nexus AI Gateway</h3>
+<h4>Nexus AI Gateway</h4>
 <p>I built a Go gateway for sharing local language models across applications. It routes chat requests by alias, enforces per-client permissions and token budgets, and streams responses over SSE. The project includes Prometheus and Grafana metrics, OpenTelemetry tracing, and a reproducible benchmark.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/nexus-ai-gateway">View on GitHub</a></li>
 </ul>
 </article>
+</div>
+</section>
+<section class="project-group">
+<h3>Frontend</h3>
+<div class="posts">
+<article>
+<img class="project-image" src="images/orbit-ui.png" alt="" loading="lazy"/>
+<h4>Orbit UI</h4>
+<p>I built a responsive frontend application with React and TypeScript. The demo includes a metrics dashboard, record management, notifications, and user roles with simulated permissions. MSW mocks the API responses.</p>
+<ul class="actions">
+<li><a class="button" href="https://github.com/GuilhermeMarquesss/orbit-studio">View on GitHub</a></li>
+</ul>
+</article>
+</div>
+</section>
+<section class="project-group">
+<h3>Data Science</h3>
+<div class="posts">
 <article>
 <img class="project-image" src="images/bank.jpg" alt="" loading="lazy"/>
-<h3>Credit Analysis for Banks.</h3>
+<h4>Credit Analysis for Banks.</h4>
 <p>I used Python, Statistics, and unsupervised Machine Learning techniques. The data science team was asked to develop a credit limit increase evaluation model based on the company's recommendation history ("deny" or "grant") and the clients' financial history.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/Credit-Card">View on GitHub</a></li>
@@ -81,7 +106,7 @@
 </article>
 <article>
 <img class="project-image" src="images/Rossmann.jpg" alt="" loading="lazy"/>
-<h3>Building a Sales Forecasting Program.</h3>
+<h4>Building a Sales Forecasting Program.</h4>
 <p>I used Python, Statistics, and unsupervised Machine Learning techniques. The CFO required forecasting models from the analysis team to support his decision on how much budget to allocate to each store.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/DataScience_Em_Producao">View on GitHub</a></li>
@@ -89,7 +114,7 @@
 </article>
 <article>
 <img class="project-image" src="images/health.jpg" alt="" loading="lazy"/>
-<h3>Model to Predict Potential New Clients</h3>
+<h4>Model to Predict Potential New Clients</h4>
 <p>I built a model to predict if a client would be interested in Vehicle Insurance. I used Python, Statistics, and unsupervised Machine Learning techniques.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/Health_Insurance_Cross_Sell">View on GitHub</a></li>
@@ -97,13 +122,14 @@
 </article>
 <article>
 <img class="project-image" src="images/fraud2.jpg" alt="" loading="lazy"/>
-<h3>Detecting Fraudulent Transactions.</h3>
+<h4>Detecting Fraudulent Transactions.</h4>
 <p>A model was created to find fraudulent transactions. I used Python, Statistics, and unsupervised Machine Learning techniques.</p>
 <ul class="actions">
 <li><a class="button" href="https://github.com/GuilhermeMarquesss/Block_Fraud">View on GitHub</a></li>
 </ul>
 </article>
 </div>
+</section>
 </section>
 <section id="about" class="bio">
 <div class="content">
@@ -160,7 +186,7 @@
 <ul>
 <li>AI agents, multi-agent systems, LLMs, RAG and MCP</li>
 <li>LangChain, LangGraph, LlamaIndex, CrewAI and Claude Code</li>
-<li>LLMOps and prompt engineering</li>
+<li>LLMOps, prompt engineering, Ollama and n8n</li>
 </ul>
 </div>
 </article>
@@ -169,9 +195,10 @@
 <div class="content">
 <h3>Software Engineering and Cloud</h3>
 <ul>
-<li>Python, FastAPI, React and APIs</li>
-<li>Google Cloud, AWS and Azure</li>
-<li>Cloud Run, Cloud Functions and systems integration</li>
+<li>Python, Go, Rust, FastAPI and REST APIs</li>
+<li>React, TypeScript, Vite and Tailwind CSS</li>
+<li>Google Cloud, AWS and Azure · Cloud Run and Cloud Functions</li>
+<li>Docker Compose, Prometheus, Grafana and OpenTelemetry</li>
 </ul>
 </div>
 </article>
@@ -180,7 +207,7 @@
 <div class="content">
 <h3>Data Engineering</h3>
 <ul>
-<li>SQL, BigQuery, Snowflake and Databricks</li>
+<li>SQL, PostgreSQL (pgvector), SQLite, BigQuery, Snowflake and Databricks</li>
 <li>ETL, ELT, PySpark and Delta Lake</li>
 </ul>
 </div>
